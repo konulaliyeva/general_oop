@@ -1,0 +1,12 @@
+public class CartItem {
+    Product product;
+    int quantity;
+    CartItem(Product product, int quantity) {
+            this.product = product;
+            this.quantity = quantity;
+    }
+
+    public int getPrice(){
+    return product.price * this.quantity;
+    }
+}
